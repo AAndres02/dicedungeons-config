@@ -1,3 +1,31 @@
 {
-  "minBuild": 14
+  "minBuild": 14,
+  "news": [
+    {
+      "id": "ejemplo",
+      "title": { "es": "Evento de ejemplo", "en": "Example event" },
+      "text": { "es": "Este anuncio ya terminó, solo muestra cómo se escribe uno", "en": "This one already ended, it only shows the format" },
+      "start": "2026-01-01",
+      "end": "2026-01-02",
+      "link": ""
+    },
+    {
+      "id": "navidad",
+      "title": { "es": "Evento de Navidad", "en": "Christmas event" },
+      "text": { "es": "¡Felices fiestas, cazadores!", "en": "Happy holidays, hunters!" },
+      "start": "2026-12-20",
+      "end": "2026-12-31",
+      "link": ""
+    }
+  ],
+  "popups": [
+    {
+      "id": "ejemplo",
+      "title": { "es": "Mensaje de ejemplo", "en": "Example message" },
+      "text": { "es": "Sale una sola vez a cada jugador. Este ya terminó, solo muestra el formato", "en": "Shown once to each player. This one already ended, it only shows the format" },
+      "start": "2026-01-01",
+      "end": "2026-01-02",
+      "link": ""
+    }
+  ]
 }
