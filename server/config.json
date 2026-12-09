@@ -1,5 +1,5 @@
 {
-  "minBuild": 14,
+  "minBuild": 1,
   "news": [
     {
       "id": "ejemplo",
@@ -13,6 +13,8 @@
       "id": "navidad",
       "title": { "es": "Evento de Navidad", "en": "Christmas event" },
       "text": { "es": "¡Felices fiestas, cazadores!", "en": "Happy holidays, hunters!" },
+      "detail": { "es": "Durante las fiestas se abre la mazmorra de Navidad. Enfréntate a elfos, muñecos de nieve, renos y regalos con sorpresa, y vence a Santa al final del camino.\n\nToca Evento para elegirla.", "en": "The Christmas dungeon opens for the holidays. Fight elves, snowmen, reindeer and surprise gifts, and defeat Santa at the end of the road.\n\nTap Event to choose it." },
+      "dungeon": "christmas",
       "start": "2026-12-20",
       "end": "2026-12-31",
       "link": ""
