@@ -1,5 +1,5 @@
 {
-  "minBuild": 1,
+  "minBuild": 5,
   "news": [
     {
       "id": "ejemplo",
@@ -28,6 +28,34 @@
       "start": "2026-01-01",
       "end": "2026-01-02",
       "link": ""
+    }
+  ],
+  "calendars": [
+    {
+      "id": "prueba1",
+      "title": { "es": "Calendario de prueba", "en": "Test calendar" },
+      "start": "2026-12-11",
+      "end": "2026-12-20",
+      "rewards": [
+        { "gold": 50 },
+        { "item": "healPotion", "count": 2 },
+        { "gold": 75 },
+        { "item": "escapeRune" },
+        { "gold": 100 },
+        { "item": "healPotion", "count": 3 },
+        { "item": "escapeRune", "gold": 150 }
+      ]
+    },
+    {
+      "id": "ejemplo",
+      "title": { "es": "Calendario de ejemplo", "en": "Example calendar" },
+      "start": "2026-01-01",
+      "end": "2026-01-02",
+      "rewards": [
+        { "gold": 40 },
+        { "item": "healPotion", "count": 3 },
+        { "item": "escapeRune", "gold": 100 }
+      ]
     }
   ]
 }
