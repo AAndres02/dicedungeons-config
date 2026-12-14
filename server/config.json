@@ -3,17 +3,17 @@
   "news": [
     {
       "id": "ejemplo",
-      "title": { "es": "Evento de ejemplo", "en": "Example event" },
-      "text": { "es": "Este anuncio ya terminó, solo muestra cómo se escribe uno", "en": "This one already ended, it only shows the format" },
+      "title": { "es": "Evento de ejemplo", "en": "Example event", "pt": "Evento de exemplo", "ja": "サンプルイベント" },
+      "text": { "es": "Este anuncio ya terminó, solo muestra cómo se escribe uno", "en": "This one already ended, it only shows the format", "pt": "Este anúncio já terminou, só mostra o formato", "ja": "このお知らせは終了しています。書き方の例です" },
       "start": "2026-01-01",
       "end": "2026-01-02",
       "link": ""
     },
     {
       "id": "navidad",
-      "title": { "es": "Evento de Navidad", "en": "Christmas event" },
-      "text": { "es": "¡Felices fiestas, cazadores!", "en": "Happy holidays, hunters!" },
-      "detail": { "es": "Durante las fiestas se abre la mazmorra de Navidad. Enfréntate a elfos, muñecos de nieve, renos y regalos con sorpresa, y vence a Santa al final del camino.\n\nToca Evento para elegirla.", "en": "The Christmas dungeon opens for the holidays. Fight elves, snowmen, reindeer and surprise gifts, and defeat Santa at the end of the road.\n\nTap Event to choose it." },
+      "title": { "es": "Evento de Navidad", "en": "Christmas event", "pt": "Evento de Natal", "ja": "クリスマスイベント" },
+      "text": { "es": "¡Felices fiestas, cazadores!", "en": "Happy holidays, hunters!", "pt": "Boas festas, caçadores!", "ja": "ハンターのみんな、メリークリスマス！" },
+      "detail": { "es": "Durante las fiestas se abre la mazmorra de Navidad. Enfrentate a elfos, muñecos de nieve, renos y regalos con sorpresa, y vencé a Papá Noel al final del camino.\n\nTocá Evento para elegirla.", "en": "The Christmas dungeon opens for the holidays. Fight elves, snowmen, reindeer and surprise gifts, and defeat Santa at the end of the road.\n\nTap Event to choose it.", "pt": "Durante as festas, a masmorra de Natal se abre. Enfrente elfos, bonecos de neve, renas e presentes surpresa, e derrote o Papai Noel no fim do caminho.\n\nToque em Evento para escolhê-la.", "ja": "クリスマスの間、クリスマスのダンジョンが開放されます。エルフ、雪だるま、トナカイ、びっくりプレゼントと戦い、道の最後でサンタを倒そう。\n\nイベントをタップして選んでね。" },
       "dungeon": "christmas",
       "start": "2026-12-11",
       "end": "2026-12-31",
@@ -23,8 +23,8 @@
   "popups": [
     {
       "id": "ejemplo",
-      "title": { "es": "Mensaje de ejemplo", "en": "Example message" },
-      "text": { "es": "Sale una sola vez a cada jugador. Este ya terminó, solo muestra el formato", "en": "Shown once to each player. This one already ended, it only shows the format" },
+      "title": { "es": "Mensaje de ejemplo", "en": "Example message", "pt": "Mensagem de exemplo", "ja": "サンプルメッセージ" },
+      "text": { "es": "Sale una sola vez a cada jugador. Este ya terminó, solo muestra el formato", "en": "Shown once to each player. This one already ended, it only shows the format", "pt": "Aparece uma só vez para cada jogador. Esta já terminou, só mostra o formato", "ja": "各プレイヤーに1回だけ表示されます。これは終了しています。書き方の例です" },
       "start": "2026-01-01",
       "end": "2026-01-02",
       "link": ""
@@ -33,7 +33,7 @@
   "calendars": [
     {
       "id": "prueba1",
-      "title": { "es": "Calendario de prueba", "en": "Test calendar" },
+      "title": { "es": "Calendario de prueba", "en": "Test calendar", "pt": "Calendário de teste", "ja": "テストカレンダー" },
       "start": "2026-12-11",
       "end": "2026-12-20",
       "rewards": [
@@ -48,7 +48,7 @@
     },
     {
       "id": "ejemplo",
-      "title": { "es": "Calendario de ejemplo", "en": "Example calendar" },
+      "title": { "es": "Calendario de ejemplo", "en": "Example calendar", "pt": "Calendário de exemplo", "ja": "サンプルカレンダー" },
       "start": "2026-01-01",
       "end": "2026-01-02",
       "rewards": [
