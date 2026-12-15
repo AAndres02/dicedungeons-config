@@ -32,18 +32,27 @@
   ],
   "calendars": [
     {
-      "id": "prueba1",
-      "title": { "es": "Calendario de prueba", "en": "Test calendar", "pt": "Calendário de teste", "ja": "テストカレンダー" },
-      "start": "2026-12-11",
-      "end": "2026-12-20",
+      "id": "earlyaccess2026",
+      "title": { "es": "Recompensas de Early Access", "en": "Early Access Rewards", "pt": "Recompensas do Early Access", "ja": "アーリーアクセス報酬" },
+      "start": "2026-12-18",
+      "end": "2026-12-25",
       "rewards": [
         { "gold": 50 },
         { "item": "healPotion", "count": 2 },
         { "gold": 75 },
+        { "item": "manaPotion", "count": 2 },
+        { "item": "luckyDie" },
         { "item": "escapeRune" },
-        { "gold": 100 },
-        { "item": "healPotion", "count": 3 },
-        { "item": "escapeRune", "gold": 150 }
+        { "item": "victoryAmulet", "gold": 100 }
+      ]
+    },
+    {
+      "id": "regalonavidad2026",
+      "title": { "es": "¡Feliz Navidad!", "en": "Merry Christmas!", "pt": "Feliz Natal!", "ja": "メリークリスマス！" },
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "rewards": [
+        { "item": "diceDagger", "gold": 100 }
       ]
     },
     {
